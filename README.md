@@ -4,7 +4,7 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 
 ## Technical Skills
 
-- **Automation & Instrumentation:** Multi-threading script development, hardware device synchronization, safety loop integration, SCPI Protocol, PyVISA, GPIB, LAN, RS-232.
+- **Automation, Testing & Instrumentation:** Automated Regression Testing (`PyTest`), CI/CD Pipelines (`GitHub Actions`), Multi-threading script development, hardware device synchronization, safety loop integration, SCPI Protocol, PyVISA, GPIB, LAN, RS-232, UART, I2C, SPI.
 - **Data Analysis, Signal Processing & ML:** Pandas DataFrames, NumPy, SciPy (curve fitting, digital filtering, and statistical BER/error estimation), PyTorch, Spectral Analysis (Real FFT), Signal Integrity (Eye Diagram, Jitter & Bathtub margin analysis), Anomaly Detection (MAD/Z-Score), Regex log parsing, and Matplotlib visualization.
 - **Design & Simulation:** Ansys Zemax OpticStudio (Sequential Mode, lens optimization, OPD fans), LTspice (analog circuit simulation and transient analysis).
 - **Lab Operations:** Cleanroom and ESD-sensitive environments, precision mechanical alignment, Acceptance Test Procedures (ATP), and root-cause failure analysis.
@@ -20,6 +20,8 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 *   **Multi-Threaded Control:** Built a concurrent architecture using Python's `threading.Event` to coordinate a Keithley SMU and a Keysight Optical Power Meter simultaneously, avoiding race conditions on the instrumentation bus.
 *   **Asynchronous Safety Loop:** Integrated a live background thread to monitor sensor temperatures at ~6.6Hz, triggering a fast shutdown (`OUTP OFF`) if the system exceeds a hard 45°C safety limit.
 *   **Data Post-Processing:** Developed a pipeline using **Pandas** for structured data cleanup and **SciPy** (`curve_fit`) to calculate laser threshold current and slope efficiency, drawing the final LIV curves alongside a residuals matrix.
+*   **Automated Verification & CI:** Engineered a modular Python architecture (`liv_engine.py`) backed by an automated `PyTest` suite and `GitHub Actions` CI workflow validating thermal safety interrupts and curve-fit accuracy.
+
   
 ### 🔗 [Quantum Metrology Engine: Time-Variant HW Verification Framework](https://github.com/GenaTab1993/Quantum_Metrology_Engine)
 *Automated electro-optical validation suite coupling deep learning architectures with quantum physics formalisms.*
@@ -65,6 +67,8 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 - **Physical Channel & Impairment Modeling:** Simulates 25 Gbps NRZ waveforms with Butterworth low-pass channel attenuation (ISI), Gaussian random timing jitter, and additive thermal/supply noise (AWGN).
 - **Automated Clock Data Recovery (CDR):** Detects transition crossing phases via minimum mean absolute voltage to dynamically center the 2-UI persistence eye window at `1.0 UI`.
 - **Statistical BER Bathtub Extrapolation:** Computes 3-sigma vertical Eye Height (`853.4 mV`) and horizontal Eye Width (`0.84 UI` at $\text{BER} \le 10^{-12}$) via Q-factor `erfc` tail extrapolation to automate Pass/Fail link margin validation.
+- **Automated Verification & CI:** Structured as a modular validation engine (`nrz_validator.py`) verified via parametrized `PyTest` regression tests and `GitHub Actions` CI across healthy and degraded link profiles.
+
 
 ---
 
@@ -79,5 +83,4 @@ For my detailed cross-disciplinary hardware reports, design verifications, and c
 
 - **Location:** Central District, Israel
 - **Professional Profiles:** www.linkedin.com/in/genady-tabachnik | Email: genatab22@gmail.com
-- **Note to Recruiters:** I am currently working full-time lab shifts. To maintain confidentiality, **please initiate first contact via LinkedIn InMail, Email, or WhatsApp message only.** Phone calls can be scheduled for after-work hours (from 18:00 onwards) or Fridays. Thank you!
-
+- **Availability:** Open to opportunities in System Validation, Quantum/Electro-Optical Engineering, and Lab Test Automation. Feel free to reach out via LinkedIn, Email, WhatsApp, or phone.
