@@ -16,8 +16,7 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 
 ## Key Projects
 
-### 🔗 BME280 Live Telemetry & Hardware-in-the-Loop (HIL) Validator
-
+### 🔗 [BME280 Live Telemetry & Hardware-in-the-Loop (HIL) Validator](https://github.com/GenaTab1993/bme280-telemetry-validator)
 *Bare-metal register-level `I2C` driver, real-time 1 Hz web dashboard, and Linux system health validator on Raspberry Pi 3B+.*
 
 - **Register-Level Silicon Bring-Up:** Engineered a standalone Python `I2C` driver from scratch without third-party wrappers, verifying chip signature (`0x60`) and extracting 26-byte factory NVM calibration coefficients.
