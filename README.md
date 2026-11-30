@@ -45,7 +45,8 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 - **Generalized Mixed-State QFI Engine:** Developed a spectral Lyapunov solver utilizing the Symmetric Logarithmic Derivative (SLD) representation to accurately calculate parameter estimation sensitivity bounds across discrete clock cycles.
 - **Authoritative Physical Tracking Loop:** Engineered a rigorous simulation pipeline tracking explicit density matrix parameter derivatives ($\partial_\theta\rho$) under independent amplitude damping Kraus channels (energy relaxation).
 - **Formal Verification Baseline:** Implemented automated numerical checks verifying ideal Schrödinger-Heisenberg representation invariance down to machine precision ($10^{-15}$) alongside continuous Kraus-adjoint map trace duality validation.
-- **Hardware-Driven Thermal Decoherence:** Extended the simulation pipeline with Qiskit to evaluate entangled Bell-state phase drift on a calibrated 127-qubit backend (`FakeBrisbane`) using live benchtop `BME280` temperature telemetry, alongside local vs. collective dephasing analysis.
+- **Hardware-Driven Thermal Decoherence & Neural Compensation:** Extended the simulation pipeline with Qiskit and PyTorch to evaluate entangled Bell-state phase drift on a calibrated 127-qubit backend (`FakeBrisbane`) using live benchtop `BME280` temperature telemetry, alongside local vs. collective dephasing analysis and real-time neural phase stabilization.
+
 
 
 > ⚠️ **Note on Development Status:** This repository represents an ongoing, active research framework. The computational modules, numerical experiments, and theoretical appendix benchmarks are not finalized and are subject to continuous optimization and structural adjustments in future versions.
