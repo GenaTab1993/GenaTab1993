@@ -7,7 +7,7 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 - **Embedded Linux & Hardware Bring-Up:** Register-level `I2C` driver development, Linux `sysfs` thermal/power diagnostics (`vcgencmd`, `dmesg`, `ethtool`, `ipmitool`), Allan Deviation noise-floor analysis, and Hardware Abstraction Layers (`HAL`).
 
 - **Automation, Testing & Instrumentation:** Automated Regression Testing (`PyTest`), CI/CD Pipelines (`GitHub Actions`), Multi-threading script development, hardware device synchronization, safety loop integration, SCPI Protocol, PyVISA, GPIB, LAN, RS-232, UART, I2C, SPI.
-- **Data Analysis, Signal Processing & ML:** Pandas DataFrames, NumPy, SciPy (curve fitting, digital filtering, and statistical BER/error estimation), PyTorch, Spectral Analysis (Real FFT), Signal Integrity (Eye Diagram, Jitter & Bathtub margin analysis), Anomaly Detection (MAD/Z-Score), Regex log parsing, and Matplotlib visualization.
+- **Data Analysis, Signal Processing, Quantum & ML:** Pandas DataFrames, NumPy, SciPy (curve fitting, digital filtering, and statistical BER/error estimation), PyTorch, Qiskit (Aer & calibrated 127-qubit noise models), SymPy, Spectral Analysis (Real FFT), Signal Integrity (Eye Diagram, Jitter & Bathtub margin analysis), Anomaly Detection (MAD/Z-Score), Regex log parsing, and Matplotlib visualization.
 - **Design & Simulation:** Ansys Zemax OpticStudio (Sequential Mode, lens optimization, OPD fans), LTspice (analog circuit simulation and transient analysis).
 - **Lab Operations:** Cleanroom and ESD-sensitive environments, precision mechanical alignment, Acceptance Test Procedures (ATP), and root-cause failure analysis.
 
@@ -38,18 +38,14 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 * **Schrödinger Implementation Mode:** Developed a real-time data streaming pipeline to process transient high-frequency waveforms (operating at $50\text{Hz}$) by mapping incoming parameters as dynamically evolving quantum state vectors $|\psi(t)\rangle$.
 * **Heisenberg Implementation Mode:** Implemented a continuous online calibration tracking loop to compensate for physical laboratory thermal drift over time, injecting stochastic perturbations directly into the active operator weight matrices $\mathbf{W_1}(t)$ and $\mathbf{W_2}(t)$.
 
-### 🔗 [Quantum Metrology Engine: Open Systems Noise Dynamics Simulator](https://github.com/GenaTab1993/quantum-metrology-open-systems)
+### 🔗 [Quantum Metrology & Optical Control Studio (v1.0.2)](https://github.com/GenaTab1993/quantum-metrology-open-systems)
 
-*An independent Python implementation of a quantum metrology simulation framework analyzing multi-particle registers under non-unitary environmental coupling.*
+*An independent Python, Qiskit, and PyTorch simulation framework and standalone portable Windows desktop application (`Apache-2.0` | `Zenodo DOI: 10.5281/zenodo.24833205`) analyzing open-system Quantum Fisher Information, thermal decoherence, and real-time optical phase stabilization.*
 
-- **Generalized Mixed-State QFI Engine:** Developed a spectral Lyapunov solver utilizing the Symmetric Logarithmic Derivative (SLD) representation to accurately calculate parameter estimation sensitivity bounds across discrete clock cycles.
-- **Authoritative Physical Tracking Loop:** Engineered a rigorous simulation pipeline tracking explicit density matrix parameter derivatives ($\partial_\theta\rho$) under independent amplitude damping Kraus channels (energy relaxation).
-- **Formal Verification Baseline:** Implemented automated numerical checks verifying ideal Schrödinger-Heisenberg representation invariance down to machine precision ($10^{-15}$) alongside continuous Kraus-adjoint map trace duality validation.
-- **Hardware-Driven Thermal Decoherence & Neural Compensation:** Extended the simulation pipeline with Qiskit and PyTorch to evaluate entangled Bell-state phase drift on a calibrated 127-qubit backend (`FakeBrisbane`) using live benchtop `BME280` temperature telemetry, alongside local vs. collective dephasing analysis and real-time neural phase stabilization.
-
-
-
-> ⚠️ **Note on Development Status:** This repository represents an ongoing, active research framework. The computational modules, numerical experiments, and theoretical appendix benchmarks are not finalized and are subject to continuous optimization and structural adjustments in future versions.
+- **Generalized Mixed-State QFI & Formal Verification:** Developed a spectral Lyapunov solver utilizing the Symmetric Logarithmic Derivative (SLD) alongside automated `SymPy` symbolic checks verifying Schrödinger–Heisenberg invariance and Kraus-adjoint duality to machine precision ($10^{-15}$).
+- **Hardware-Driven Thermal Decoherence & 127-Qubit Benchmarking:** Extended the simulation with `Qiskit` to evaluate entangled Bell-state phase drift and Decoherence-Free Subspace (`DFS`) encoding on IBM's calibrated 127-qubit backend (`FakeBrisbane`) driven by live benchtop `BME280` temperature telemetry.
+- **Closed-Loop Optical Bench Digital Twin & Neural Control:** Built a real-time 650 nm Michelson interferometer digital twin combining scale-invariant differential `PyTorch` phase-drift prediction, synchronous lock-in demodulation, and modulo-$2\pi$ actuator flyback control.
+- **Interactive Desktop Studio & Architecture Advisor (`v1.0.2`):** Packaged the complete suite into a zero-dependency portable Windows executable (`gui_app.py`) evaluating 6 physical link parameters to map Classical SQL, Passive DFS, and Active Hybrid Control regimes on a live 2D phase diagram.
 
 
 ### 🔗 [Camelot Electro-Optical Co-Simulation & Hardware Validation Engine](https://github.com/GenaTab1993/Camelot_Electro_Optical_Cosim)
