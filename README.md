@@ -44,7 +44,7 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 
 - **Generalized Mixed-State QFI & Formal Verification:** Developed a spectral Lyapunov solver utilizing the Symmetric Logarithmic Derivative (SLD) alongside automated `SymPy` symbolic checks verifying Schrödinger–Heisenberg invariance and Kraus-adjoint duality to machine precision ($10^{-15}$).
 - **Hardware-Driven Thermal Decoherence & 127-Qubit Benchmarking:** Extended the simulation with `Qiskit` to evaluate entangled Bell-state phase drift and Decoherence-Free Subspace (`DFS`) encoding on IBM's calibrated 127-qubit backend (`FakeBrisbane`) driven by live benchtop `BME280` temperature telemetry.
-- **Closed-Loop Optical Bench Digital Twin & Neural Control:** Built a real-time 650 nm Michelson interferometer digital twin combining scale-invariant differential `PyTorch` phase-drift prediction, synchronous lock-in demodulation, and modulo- $2\pi$ actuator flyback control.
+- **Closed-Loop Optical Bench Digital Twin & Neural Control:** Built a real-time 650 nm Michelson interferometer digital twin combining scale-invariant differential `PyTorch` phase-drift prediction, synchronous lock-in demodulation, and modulo - $2\pi$ actuator flyback control.
 - **Interactive Desktop Studio & Architecture Advisor (`v1.0.2`):** Packaged the complete suite into a zero-dependency portable Windows executable (`gui_app.py`) evaluating 6 physical link parameters to map Classical SQL, Passive DFS, and Active Hybrid Control regimes on a live 2D phase diagram.
 
 
