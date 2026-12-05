@@ -16,6 +16,16 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 
 ## Key Projects
 
+### 🔗 [Quantum Metrology & Optical Control Studio (v1.0.2)](https://github.com/GenaTab1993/quantum-metrology-open-systems)
+
+*An independent Python, Qiskit, and PyTorch simulation framework and standalone portable Windows desktop application (`Apache-2.0` | `Zenodo DOI: 10.5281/zenodo.24833205`) analyzing open-system Quantum Fisher Information, thermal decoherence, and real-time optical phase stabilization.*
+
+- **Generalized Mixed-State QFI & Formal Verification:** Developed a spectral Lyapunov solver utilizing the Symmetric Logarithmic Derivative (SLD) alongside automated `SymPy` symbolic checks verifying Schrödinger–Heisenberg invariance and Kraus-adjoint duality to machine precision ($10^{-15}$).
+- **Hardware-Driven Thermal Decoherence & 127-Qubit Benchmarking:** Extended the simulation with `Qiskit` to evaluate entangled Bell-state phase drift and Decoherence-Free Subspace (`DFS`) encoding on IBM's calibrated 127-qubit backend (`FakeBrisbane`) driven by live benchtop `BME280` temperature telemetry.
+- **Closed-Loop Optical Bench Digital Twin & Neural Control:** Built a real-time 650 nm Michelson interferometer digital twin combining scale-invariant differential `PyTorch` phase-drift prediction, synchronous lock-in demodulation, and modulo - $2\pi$ actuator flyback control.
+- **Interactive Desktop Studio & Architecture Advisor (`v1.0.2`):** Packaged the complete suite into a zero-dependency portable Windows executable (`gui_app.py`) evaluating 6 physical link parameters to map Classical SQL, Passive DFS, and Active Hybrid Control regimes on a live 2D phase diagram.
+
+
 ### 🔗 [BME280 Live Telemetry & Hardware-in-the-Loop (HIL) Validator](https://github.com/GenaTab1993/bme280-telemetry-validator)
 *Bare-metal register-level `I2C` driver, real-time 1 Hz web dashboard, and Linux system health validator on Raspberry Pi 3B+.*
 
@@ -37,15 +47,6 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 * **Physics-Driven Deep Learning:** Engineered a multi-layer neural network (`PyTorch`) to model continuous Modulation Transfer Function (MTF) parameters and signal integrity tracks for industrial cameras.
 * **Schrödinger Implementation Mode:** Developed a real-time data streaming pipeline to process transient high-frequency waveforms (operating at $50\text{Hz}$) by mapping incoming parameters as dynamically evolving quantum state vectors $|\psi(t)\rangle$.
 * **Heisenberg Implementation Mode:** Implemented a continuous online calibration tracking loop to compensate for physical laboratory thermal drift over time, injecting stochastic perturbations directly into the active operator weight matrices $\mathbf{W_1}(t)$ and $\mathbf{W_2}(t)$.
-
-### 🔗 [Quantum Metrology & Optical Control Studio (v1.0.2)](https://github.com/GenaTab1993/quantum-metrology-open-systems)
-
-*An independent Python, Qiskit, and PyTorch simulation framework and standalone portable Windows desktop application (`Apache-2.0` | `Zenodo DOI: 10.5281/zenodo.24833205`) analyzing open-system Quantum Fisher Information, thermal decoherence, and real-time optical phase stabilization.*
-
-- **Generalized Mixed-State QFI & Formal Verification:** Developed a spectral Lyapunov solver utilizing the Symmetric Logarithmic Derivative (SLD) alongside automated `SymPy` symbolic checks verifying Schrödinger–Heisenberg invariance and Kraus-adjoint duality to machine precision ($10^{-15}$).
-- **Hardware-Driven Thermal Decoherence & 127-Qubit Benchmarking:** Extended the simulation with `Qiskit` to evaluate entangled Bell-state phase drift and Decoherence-Free Subspace (`DFS`) encoding on IBM's calibrated 127-qubit backend (`FakeBrisbane`) driven by live benchtop `BME280` temperature telemetry.
-- **Closed-Loop Optical Bench Digital Twin & Neural Control:** Built a real-time 650 nm Michelson interferometer digital twin combining scale-invariant differential `PyTorch` phase-drift prediction, synchronous lock-in demodulation, and modulo - $2\pi$ actuator flyback control.
-- **Interactive Desktop Studio & Architecture Advisor (`v1.0.2`):** Packaged the complete suite into a zero-dependency portable Windows executable (`gui_app.py`) evaluating 6 physical link parameters to map Classical SQL, Passive DFS, and Active Hybrid Control regimes on a live 2D phase diagram.
 
 
 ### 🔗 [Camelot Electro-Optical Co-Simulation & Hardware Validation Engine](https://github.com/GenaTab1993/Camelot_Electro_Optical_Cosim)
