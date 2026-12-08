@@ -25,6 +25,13 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 - **Closed-Loop Optical Bench Digital Twin & Neural Control:** Built a real-time 650 nm Michelson interferometer digital twin combining scale-invariant differential `PyTorch` phase-drift prediction, synchronous lock-in demodulation, and modulo - $2\pi$ actuator flyback control.
 - **Interactive Desktop Studio & Architecture Advisor (`v1.0.2`):** Packaged the complete suite into a zero-dependency portable Windows executable (`gui_app.py`) evaluating 6 physical link parameters to map Classical SQL, Passive DFS, and Active Hybrid Control regimes on a live 2D phase diagram.
 
+### 🔗 [Capstone System Integration & Monte Carlo ATP Validator](https://github.com/GenaTab1993/capstone-atp-validation)
+*End-to-end free-space optical communication link model and 5,000-trial Monte Carlo Acceptance Test Procedure (ATP) validation suite bridging Ansys Zemax OpticStudio, LTspice, and live Raspberry Pi BME280 telemetry.*
+
+- **3D Sequential Ray Tracing & Zemax Tolerance Replay:** Engineered a standalone vector Snell's law ray tracer (`ee_raytrace.py`) and Monte Carlo tolerance replay engine (`ee_tolerance.py`) evaluating Encircled Energy ($\ge 98\%$) on a PIN photodiode and deriving mechanical pointing budgets ($\le 0.11^\circ/\text{axis}$) for $\ge 95\%$ assembly yield.
+- **SPICE-Calibrated TIA Bandwidth & Yield Modeling:** Coupled LTspice transient/AC simulations of a damped MOSFET laser driver and dual-supply LT1818 TIA ($C_f = 1.5\text{ pF}$, $80\text{ dB}\Omega$ gain) with an empirically calibrated bandwidth model ($12.57\text{–}12.68\text{ MHz}$), resolving a conservative textbook single-pole underestimate ($92.3\% \rightarrow 100\%$ ATP yield).
+- **Hardware-Anchored Telemetry & Automated CI:** Grounded optical and thermal models in live environmental measurements from a Raspberry Pi 3B+ and Bosch BME280 sensor, backed by automated `PyTest` regression suites and `GitHub Actions` CI workflows (`validator.py`, `compare_designs.py`).
+
 
 ### 🔗 [BME280 Live Telemetry & Hardware-in-the-Loop (HIL) Validator](https://github.com/GenaTab1993/bme280-telemetry-validator)
 *Bare-metal register-level `I2C` driver, real-time 1 Hz web dashboard, and Linux system health validator on Raspberry Pi 3B+.*
