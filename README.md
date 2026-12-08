@@ -32,6 +32,19 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 - **SPICE-Calibrated TIA Bandwidth & Yield Modeling:** Coupled LTspice transient/AC simulations of a damped MOSFET laser driver and dual-supply LT1818 TIA ($C_f = 1.5\text{ pF}$, $80\text{ dB}\Omega$ gain) with an empirically calibrated bandwidth model ($12.57\text{–}12.68\text{ MHz}$), resolving a conservative textbook single-pole underestimate ($92.3\% \rightarrow 100\%$ ATP yield).
 - **Hardware-Anchored Telemetry & Automated CI:** Grounded optical and thermal models in live environmental measurements from a Raspberry Pi 3B+ and Bosch BME280 sensor, backed by automated `PyTest` regression suites and `GitHub Actions` CI workflows (`validator.py`, `compare_designs.py`).
 
+### 🔗 [End-to-End Electro-Optical Transceiver Cosimulation](https://github.com/GenaTab1993/ltspice-electro-optical-transceiver)
+*End-to-end electro-optical transceiver cosimulation linking circuit models, optical channels, and environmental telemetry.*
+
+- **Circuit & Link Modeling:** Simulated an optical link combining laser driving, photodetector, and TIA modeling.
+- **Environmental Anchoring:** Integrated optical and circuit models with live temperature and pressure sensor data.
+- **Automated Analysis:** Utilized Python pipelines to extract transient response metrics and verify timing budgets.
+
+### 🔗 [Optical Manufacturing Tolerancing & Monte Carlo Yield Analyzer](https://github.com/GenaTab1993/zemax-optical-tolerancing-monte-carlo)
+*Manufacturing tolerance allocation and Monte Carlo yield analysis for a multi-element imaging lens assembly.*
+
+- **Tolerancing & Monte Carlo:** Defined surface, thickness, and tilt tolerances to model optical variations across simulated production runs.
+- **Yield Analytics:** Developed Python scripts to process Monte Carlo outputs and identify key tolerance drivers.
+- **System Integration:** Exported alignment error distributions for downstream validation and link budget integration.
 
 ### 🔗 [BME280 Live Telemetry & Hardware-in-the-Loop (HIL) Validator](https://github.com/GenaTab1993/bme280-telemetry-validator)
 *Bare-metal register-level `I2C` driver, real-time 1 Hz web dashboard, and Linux system health validator on Raspberry Pi 3B+.*
