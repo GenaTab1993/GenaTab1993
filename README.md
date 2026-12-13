@@ -50,7 +50,7 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 *Bare-metal register-level `I2C` driver, real-time 1 Hz web dashboard, and Linux system health validator on Raspberry Pi 3B+.*
 
 - **Register-Level Silicon Bring-Up:** Engineered a standalone Python `I2C` driver from scratch without third-party wrappers, verifying chip signature (`0x60`) and extracting 26-byte factory NVM calibration coefficients.
-- **Live Telemetry & Thermal Metrology:** Built a zero-dependency 1 Hz HTTP dashboard and Linux `sysfs`/`vcgencmd` monitor characterizing ambient drift (`-0.0605 °C/min`) and noise floor via Allan Deviation (`0.0036 °C` at `tau=1s`).
+- **Live Telemetry & Thermal Metrology:** Built a zero-dependency 1 Hz HTTP dashboard and Linux `sysfs`/`vcgencmd` monitor characterizing ambient drift (`-0.0605 °C/min`) and noise floor via Allan Deviation (`0.0041 °C` at `tau=1s`).
 - **HIL & Automated Verification:** Integrated live hardware telemetry into the laser `LIV` safety-cutoff loop and verified functionality via a stateful mock `I2C` bus (`PyTest` + `GitHub Actions`).
 
 ### 🔗 [Multi-Instrument Automated LIV Test Executive](https://github.com/GenaTab1993/Optical-Automation-LIV-Data-Engine)
