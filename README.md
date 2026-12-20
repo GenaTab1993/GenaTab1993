@@ -25,6 +25,14 @@ I am a **Physics & Mathematics Graduate (B.Sc.) and Hardware Integration & Test 
 - **Closed-Loop Optical Bench Digital Twin & Neural Control:** Built a real-time 650 nm Michelson interferometer digital twin combining scale-invariant differential `PyTorch` phase-drift prediction, synchronous lock-in demodulation, and modulo - $2\pi$ actuator flyback control.
 - **Interactive Desktop Studio & Architecture Advisor (`v1.0.2`):** Packaged the complete suite into a zero-dependency portable Windows executable (`gui_app.py`) evaluating 6 physical link parameters to map Classical SQL, Passive DFS, and Active Hybrid Control regimes on a live 2D phase diagram.
 
+### 🔗 [HIL Optical Phase Stabilizer (Raspberry Pi 3B+)](https://github.com/GenaTab1993/hil-optical-phase-stabilizer)
+
+*Hardware-in-the-Loop (HIL) 20 Hz closed-loop phase stabilization bench on Raspberry Pi 3B+ driven by live Bosch BME280 `I2C` telemetry and filtered `20 kHz` PWM actuation.*
+
+- **Hardware Bring-Up & Unloaded RC Stage:** Interfaced a Bosch BME280 (`0x77`, chip ID `0x60`) via a SparkFun Qwiic SHIM and register-level `smbus2` driver (`hil_phase_stabilizer.py`). Drove a `20 kHz` `pigpio` hardware PWM output (with automatic `gpiozero` `2 kHz` fallback) into a parallel split node: an unloaded RC filter ($1\text{ k}\Omega$ + $10\ \mu\text{F}$, $f_c \approx 15.9\text{ Hz}$) and a separate $330\ \Omega$ PZT activity LED branch, paired with a `GPIO 23` lock indicator.
+- **20 Hz PI Loop & Optical Drift Model:** Combined live temperature and barometric pressure readings with a $650\text{ nm}$ simplified Edlén air-index model, mount expansion ($\alpha = 1.6\times 10^{-5}/^\circ\text{C}$), and $0.4\text{ Hz}$ micro-vibration in a monotonic-clock PI controller ($K_p = 0.65$, $K_i = 4.50$, anti-windup clamp $\pm 25.0$) executing modulo-$2\pi$ sawtooth wraps every $\sim 0.49^\circ\text{C}$ across $0\text{–}3.3\text{ V}$.
+- **Recorded Bench Validation:** Logged raw 20 Hz telemetry in `data/hil_telemetry_log.csv` (750 samples, `37.45 s`: **99.87%** `LOCKED` within $\pm 0.12\text{ rad}$ / $\sim\lambda/52$, `0.0168 rad RMS`, 0 wraps) and `data/thermal_step_log.csv` (801 samples, `40.00 s`, $\Delta T$ up to `+0.3553 °C`: 2 clean sawtooth wraps at `11.65 s` and `20.55 s`, **86.52%** `LOCKED`, `0.0364 rad RMS` while locked), visualized with `plot_hil_telemetry.py`.
+
 ### 🔗 [Capstone System Integration & Monte Carlo ATP Validator](https://github.com/GenaTab1993/capstone-atp-validation)
 *End-to-end free-space optical communication link model and 5,000-trial Monte Carlo Acceptance Test Procedure (ATP) validation suite bridging Ansys Zemax OpticStudio, LTspice, and live Raspberry Pi BME280 telemetry.*
 
